@@ -1,0 +1,7 @@
+{
+  "apiKey": "your-anthropic-api-key-here",
+  "model": "claude-sonnet-4-20250514",
+  "mode": "default",
+  "theme": "default",
+  "autoApprove": false
+}
